@@ -1,0 +1,10 @@
+{
+  "name": "DosisCampo",
+  "short_name": "DosisCampo",
+  "description": "Calculadora de tratamientos y cargas para dron y tractor.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eef2f5",
+  "theme_color": "#367C2B"
+}
